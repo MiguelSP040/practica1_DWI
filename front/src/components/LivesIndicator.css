@@ -1,0 +1,39 @@
+.lives-indicator {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.lives-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+
+.lives-hearts {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+.heart {
+  font-size: 1.5rem;
+  transition: all 0.3s ease-in-out;
+  display: inline-block;
+}
+
+.heart-active {
+  opacity: 1;
+  transform: scale(1);
+  animation: pulse 1s infinite;
+}
+
+.heart-inactive {
+  opacity: 0.2;
+  filter: grayscale(100%);
+}
+
+@media (max-width: 768px) {
+  .heart {
+    font-size: 1.25rem;
+  }
+}

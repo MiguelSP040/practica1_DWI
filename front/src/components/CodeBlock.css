@@ -1,0 +1,60 @@
+.code-block {
+  background: #1e1e1e;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin: var(--spacing-lg) 0;
+  box-shadow: var(--shadow-md);
+}
+
+.code-block-header {
+  background: #2d2d2d;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-bottom: 1px solid #3d3d3d;
+}
+
+.code-block-dots {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.dot-red {
+  background: #ff5f56;
+}
+
+.dot-yellow {
+  background: #ffbd2e;
+}
+
+.dot-green {
+  background: #27c93f;
+}
+
+.code-block-content {
+  padding: var(--spacing-lg);
+  margin: 0;
+  overflow-x: auto;
+}
+
+.code-block-content code {
+  font-family: 'Fira Code', 'Courier New', monospace;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: #d4d4d4;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .code-block-content {
+    padding: var(--spacing-md);
+  }
+  
+  .code-block-content code {
+    font-size: 0.875rem;
+  }
+}

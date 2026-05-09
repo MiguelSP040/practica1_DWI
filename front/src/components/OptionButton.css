@@ -1,0 +1,96 @@
+.option-button {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  width: 100%;
+  padding: var(--spacing-lg);
+  background: var(--color-white);
+  border: 3px solid var(--color-bg-light);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  text-align: left;
+  font-family: 'Inter', sans-serif;
+}
+
+.option-button:hover:not(.option-button-disabled) {
+  border-color: var(--color-primary-blue);
+  transform: translateX(4px);
+  box-shadow: var(--shadow-md);
+}
+
+.option-letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--color-bg-light);
+  color: var(--color-primary-dark);
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 1.125rem;
+  flex-shrink: 0;
+}
+
+.option-text {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-primary-dark);
+  flex: 1;
+}
+
+/* Estados */
+.option-button-selected {
+  border-color: var(--color-primary-blue);
+  background: #eff6ff;
+}
+
+.option-button-selected .option-letter {
+  background: var(--color-primary-blue);
+  color: var(--color-white);
+}
+
+.option-button-correct {
+  border-color: var(--color-success);
+  background: #f0fdf4;
+  animation: pulse 0.5s ease-in-out;
+}
+
+.option-button-correct .option-letter {
+  background: var(--color-success);
+  color: var(--color-white);
+}
+
+.option-button-incorrect {
+  border-color: var(--color-error);
+  background: #fef2f2;
+  animation: shake 0.5s ease-in-out;
+}
+
+.option-button-incorrect .option-letter {
+  background: var(--color-error);
+  color: var(--color-white);
+}
+
+.option-button-disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .option-button {
+    padding: var(--spacing-md);
+    gap: var(--spacing-sm);
+  }
+  
+  .option-letter {
+    width: 36px;
+    height: 36px;
+    font-size: 1rem;
+  }
+  
+  .option-text {
+    font-size: 0.9375rem;
+  }
+}

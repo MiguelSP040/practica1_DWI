@@ -1,0 +1,137 @@
+.defeat-screen {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  animation: slideInUp 0.5s ease-in-out;
+}
+
+.defeat-card {
+  text-align: center;
+}
+
+.defeat-icon {
+  margin-bottom: var(--spacing-xl);
+}
+
+.broken-heart {
+  font-size: 6rem;
+  animation: shake 0.5s ease-in-out;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.1));
+}
+
+.defeat-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  margin-bottom: var(--spacing-md);
+}
+
+.defeat-message {
+  font-size: 1.25rem;
+  color: #64748b;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.defeat-score-container {
+  background: var(--color-bg-light);
+  padding: var(--spacing-2xl);
+  border-radius: var(--radius-xl);
+  margin-bottom: var(--spacing-xl);
+}
+
+.defeat-score-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #64748b;
+  margin-bottom: var(--spacing-sm);
+}
+
+.defeat-score-value {
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  line-height: 1;
+}
+
+.defeat-tips {
+  text-align: left;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.defeat-tips-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  margin-bottom: var(--spacing-md);
+}
+
+.tip {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background: var(--color-bg-light);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--spacing-sm);
+  transition: all 0.2s ease-in-out;
+}
+
+.tip:hover {
+  transform: translateX(4px);
+  box-shadow: var(--shadow-sm);
+}
+
+.tip-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.tip-text {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-primary-dark);
+  line-height: 1.6;
+}
+
+.defeat-actions {
+  margin-bottom: var(--spacing-xl);
+}
+
+.defeat-footer {
+  padding-top: var(--spacing-lg);
+  border-top: 2px solid var(--color-bg-light);
+}
+
+.defeat-footer-text {
+  font-size: 0.875rem;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .broken-heart {
+    font-size: 4rem;
+  }
+  
+  .defeat-title {
+    font-size: 2rem;
+  }
+  
+  .defeat-message {
+    font-size: 1.125rem;
+  }
+  
+  .defeat-score-value {
+    font-size: 3rem;
+  }
+  
+  .defeat-tips-title {
+    font-size: 1rem;
+  }
+  
+  .tip-text {
+    font-size: 0.875rem;
+  }
+}
